@@ -1,0 +1,360 @@
+.dashboardPage {
+  min-height: 100%;
+  padding: 28px 28px 32px;
+  background: linear-gradient(180deg, #fff8f2 0%, #f9f1ea 100%);
+}
+
+.pageHeader {
+  margin-bottom: 28px;
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.pageHeaderMain {
+  flex: 1;
+  min-width: 320px;
+}
+
+.pageTitle {
+  color: #3f2f25;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 8px;
+}
+
+.pageDesc {
+  color: #8f7a67;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.headerHighlight {
+  min-width: 280px;
+  padding: 24px 28px;
+  border-radius: 28px;
+  background: linear-gradient(135deg, #f6a26b 0%, #e07b52 100%);
+  box-shadow: 0 16px 36px rgba(170, 120, 80, 0.14);
+}
+
+.headerHighlightLabel {
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.headerHighlightValue {
+  color: #fff;
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.headerHighlightSub {
+  margin-top: 10px;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 14px;
+}
+
+.statsRow {
+  margin-bottom: 32px;
+}
+
+.section {
+  margin-top: 32px;
+}
+
+.statCard {
+  height: 100%;
+  border: none;
+  border-radius: 28px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #fff4ec 0%, #fde7d9 100%);
+  box-shadow: 0 12px 30px rgba(170, 120, 80, 0.08);
+
+  :global {
+    .ant-card-body {
+      padding: 28px;
+      min-height: 190px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+  }
+}
+
+.statCardAccent {
+  background: linear-gradient(135deg, #f09a62 0%, #e38254 100%);
+
+  .statLabel,
+  .statValue,
+  .statSub {
+    color: #fff;
+  }
+
+  .statSub {
+    opacity: 0.92;
+  }
+}
+
+.statLabel {
+  color: #8e7966;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.statValue {
+  margin-top: 16px;
+  color: #3e2d23;
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.statSub {
+  margin-top: 18px;
+  color: #9b8472;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.chartCard {
+  height: 100%;
+  border: none;
+  border-radius: 28px;
+  background: #fffaf6;
+  box-shadow: 0 12px 30px rgba(170, 120, 80, 0.08);
+
+  :global {
+    .ant-card-head {
+      border-bottom: 1px solid #f2e7dd;
+      min-height: 72px;
+      padding: 0 28px;
+    }
+
+    .ant-card-head-title {
+      color: #433229;
+      font-size: 17px;
+      font-weight: 700;
+      padding: 22px 0;
+    }
+
+    .ant-card-body {
+      padding: 22px 28px 24px;
+    }
+  }
+}
+
+.customTable {
+  :global {
+    .ant-table {
+      background: transparent;
+    }
+
+    .ant-table-container {
+      border-radius: 18px;
+      overflow: hidden;
+    }
+
+    .ant-table-thead > tr > th {
+      background: #fff3ea;
+      color: #6f5b4c;
+      border-bottom: none;
+      font-weight: 700;
+      padding-top: 16px;
+      padding-bottom: 16px;
+    }
+
+    .ant-table-tbody > tr > td {
+      border-bottom: 1px solid #f4e7dc;
+      color: #4f4035;
+      padding-top: 16px;
+      padding-bottom: 16px;
+    }
+
+    .ant-table-tbody > tr:hover > td {
+      background: #fff8f3 !important;
+    }
+  }
+}
+
+.successTag {
+  border: none;
+  border-radius: 999px;
+  background: #eaf7ed;
+  color: #5f9b6b;
+  padding: 4px 10px;
+}
+
+.expiredTag {
+  border: none;
+  border-radius: 999px;
+  background: #fdecea;
+  color: #d56d5f;
+  padding: 4px 10px;
+}
+
+.activityList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.activityItem {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding-bottom: 14px;
+  border-bottom: 1px dashed #eadacc;
+
+  &:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+}
+
+.activityTime {
+  min-width: 56px;
+  height: 32px;
+  border-radius: 999px;
+  background: #fff1e7;
+  color: #d07c52;
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.activityContent {
+  flex: 1;
+}
+
+.activityTitle {
+  color: #48372c;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 4px;
+  line-height: 1.5;
+}
+
+.activityDesc {
+  color: #8d7867;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.progressBlock {
+  margin-top: 24px;
+  padding: 18px;
+  border-radius: 18px;
+  background: #fff4ec;
+}
+
+.progressHeader {
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #6f5b4c;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+@media (max-width: 1200px) {
+  .dashboardPage {
+    padding: 22px;
+  }
+
+  .headerHighlight {
+    min-width: 100%;
+  }
+}
+
+@media (max-width: 992px) {
+  .dashboardPage {
+    padding: 18px;
+  }
+
+  .pageHeader {
+    margin-bottom: 24px;
+    gap: 20px;
+  }
+
+  .pageTitle {
+    font-size: 26px;
+  }
+
+  .statsRow {
+    margin-bottom: 24px;
+  }
+
+  .section {
+    margin-top: 24px;
+  }
+
+  .statCard {
+    :global {
+      .ant-card-body {
+        min-height: auto;
+        padding: 24px;
+      }
+    }
+  }
+
+  .statValue {
+    font-size: 38px;
+  }
+
+  .chartCard {
+    :global {
+      .ant-card-head {
+        padding: 0 22px;
+      }
+
+      .ant-card-head-title {
+        padding: 18px 0;
+        font-size: 16px;
+      }
+
+      .ant-card-body {
+        padding: 18px 22px 20px;
+      }
+    }
+  }
+}
+
+@media (max-width: 576px) {
+  .dashboardPage {
+    padding: 14px;
+  }
+
+  .pageTitle {
+    font-size: 24px;
+  }
+
+  .pageDesc {
+    font-size: 14px;
+  }
+
+  .headerHighlight {
+    padding: 20px 22px;
+    border-radius: 24px;
+  }
+
+  .headerHighlightValue {
+    font-size: 30px;
+  }
+
+  .statCard {
+    border-radius: 24px;
+  }
+
+  .chartCard {
+    border-radius: 24px;
+  }
+}
