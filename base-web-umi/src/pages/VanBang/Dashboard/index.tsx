@@ -320,7 +320,7 @@ const DashboardPage = () => {
         <div className={styles.pageHeaderMain}>
           <div className={styles.pageTitle}>Tổng quan dashboard</div>
           <div className={styles.pageDesc}>
-            Giao diện phối màu nhẹ, hiện đại theo phong cách kem – cam pastel
+            Tổng quan về hệ thống Quản lí sổ văn bằng
           </div>
         </div>
 
