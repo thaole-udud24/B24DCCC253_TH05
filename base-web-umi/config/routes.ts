@@ -1,4 +1,5 @@
 ﻿export default [
+  // ================= USER =================
   {
     path: '/user',
     layout: false,
@@ -16,20 +17,21 @@
     ],
   },
 
-  ///////////////////////////////////
-  // DEFAULT MENU
+  // ================= DASHBOARD =================
   {
     path: '/dashboard',
     name: 'Dashboard',
     component: './TrangChu',
     icon: 'HomeOutlined',
   },
+
   {
     path: '/gioi-thieu',
     name: 'About',
     component: './TienIch/GioiThieu',
     hideInMenu: true,
   },
+
   {
     path: '/random-user',
     name: 'RandomUser',
@@ -37,8 +39,7 @@
     icon: 'ArrowsAltOutlined',
   },
 
-  ///////////////////////////////////
-  // VAN BANG MODULE
+  // ================= VAN BANG =================
   {
     path: '/van-bang',
     name: 'Văn bằng chứng chỉ',
@@ -81,8 +82,40 @@
     ],
   },
 
-  ///////////////////////////////////
-  // OTHER
+  // ================= CAU LAC BO =================
+  {
+    path: '/caulacbo',
+    name: 'Câu lạc bộ',
+    icon: 'TeamOutlined',
+    routes: [
+      {
+        path: '/caulacbo',
+        redirect: '/caulacbo/club',
+      },
+      {
+        path: '/caulacbo/club',
+        component: './CauLacBo/Club',
+        name: 'Danh sách CLB',
+      },
+      {
+        path: '/caulacbo/application',
+        component: './CauLacBo/Application',
+        name: 'Đơn đăng ký',
+      },
+      {
+        path: '/caulacbo/member',
+        component: './CauLacBo/Member',
+        name: 'Thành viên',
+      },
+      {
+        path: '/caulacbo/report',
+        component: './CauLacBo/Report',
+        name: 'Báo cáo',
+      },
+    ],
+  },
+
+  // ================= NOTIFICATION =================
   {
     path: '/notification',
     routes: [
@@ -99,6 +132,7 @@
     hideInMenu: true,
   },
 
+  // ================= EXCEPTION =================
   {
     path: '/403',
     component: './exception/403/403Page',
@@ -110,7 +144,7 @@
     layout: false,
   },
 
-  // ⚠️ LUÔN ĐỂ 404 CUỐI CÙNG
+  // ⚠️ LUÔN ĐỂ 404 CUỐI
   {
     component: './exception/404',
   },
